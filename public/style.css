@@ -1301,3 +1301,43 @@ dialog small {
     margin: 0 0 6px 6px;
   }
 }
+
+.chat-launcher {
+  position: fixed;
+  z-index: 4;
+  right: max(clamp(16px, 2vw, 32px), env(safe-area-inset-right));
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  width: clamp(54px, 5vw, 64px);
+  aspect-ratio: 1;
+  background: var(--orange);
+  border: var(--line);
+  border-radius: 50%;
+  box-shadow: 0 4px var(--ink);
+  font-size: 24px;
+}
+.chat-launcher .icon {
+  fill: var(--cream);
+  stroke-width: 1.9;
+}
+body:has(dialog[open]) .chat-launcher {
+  visibility: hidden;
+}
+/* Leave room for the hosting badge when Netlify adds it. */
+body:has(#nl-badge-frame) .chat-launcher {
+  bottom: calc(66px + env(safe-area-inset-bottom));
+}
+@media (hover: hover) {
+  .chat-launcher:hover {
+    background: var(--yellow);
+    transform: translateY(-3px);
+  }
+}
+.chat-launcher:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px var(--ink);
+}
+@media (max-width: 760px) {
+  footer.wrap {
+    padding-bottom: 110px;
+  }
+}
