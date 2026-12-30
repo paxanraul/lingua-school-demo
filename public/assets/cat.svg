@@ -1,0 +1,24 @@
+<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg" fill="#ff8239" stroke="#181716" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+<defs>
+ <g id="head">
+ <path d="M47 48Q40 30 47 7Q48 3 65 19Q82 13 96 19Q114 1 115 8Q121 24 113 47Q102 67 77 65Q51 64 47 48Z"/>
+ <path d="M47 20L50 12L56 20M104 21L112 13L114 21" fill="#ffc5b0" stroke="none"/>
+ <path d="M74 18L76 23M82 17V24M90 18L89 22M54 43L36 39M54 48L37 50M105 43L124 37M105 48L124 50"/>
+ <g fill="#fffdf3"><ellipse cx="70" cy="36" rx="8" ry="10"/><ellipse cx="89" cy="36" rx="8" ry="10"/></g>
+ <g fill="#181716"><ellipse cx="72" cy="37" rx="3" ry="5"/><ellipse cx="91" cy="37" rx="3" ry="5"/><path d="M77 47h6l-3 3z"/></g>
+ <path d="M72 51q4 6 8 0q4 6 8 0" fill="none" stroke-width="2"/>
+ </g>
+ <g id="box">
+ <path d="M33 53H126L122 102H38Z" fill="#ffc638"/>
+ <path d="M33 53L20 72H67L79 53L91 72H139L126 53Z" fill="#ffdf64"/>
+ <path d="M79 55V101" fill="none"/>
+ <path d="M97 81h17v12H97z" fill="#fffaf0" stroke-width="2"/>
+ </g>
+ <g id="chair"><path fill="#d1adff" d="M35 44V14Q35 5 44 5H116Q125 5 125 15V44H111V34H49V44Z"/><rect x="25" y="41" width="110" height="13" rx="6" fill="#d1adff"/><path d="M35 54L30 103H41L49 54M111 54L119 103H130L125 54" fill="#b98df0"/></g>
+</defs>
+<style>g:target{display:inline}</style>
+<g id="in" display="none"><use href="#head"/><use href="#box"/><path d="M53 52q10-8 12 3q0 11-12 6zM95 53q12-9 12 5q-5 10-12 1z"/></g>
+<g id="on" display="none"><use href="#box"/><use href="#head" transform="translate(15 -1) scale(.81)"/></g>
+<g id="under" display="none"><use href="#chair"/><use href="#head" transform="translate(20 53) scale(.75)"/></g>
+<g id="ball" display="none"><use href="#box"/><circle cx="80" cy="30" r="23" fill="#cfabff"/><path d="M58 31Q92 20 100 39M65 45Q76 30 95 33M59 22Q78 10 101 27M86 9Q94 12 96 21M73 50Q79 39 100 40" fill="none" stroke-width="2.1"/></g>
+</svg>

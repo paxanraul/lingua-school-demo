@@ -1,0 +1,12 @@
+{
+  "name": "flippo-school",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start": "netlify dev"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
