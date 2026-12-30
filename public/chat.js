@@ -9,10 +9,10 @@ export function chat({ show, screen, icon }) {
   show(
     'AI-консультант',
     `<div class="messages" role="log" aria-label="Переписка">
-   <div class="bot">Здравствуйте! Я помощник Flippo. Подскажу, какую программу выбрать и как проходят занятия.</div>
+   <div class="bot">Я помощник Flippo. Спросите о программе для вашего класса, расписании, стоимости или вводном уроке.</div>
    <div class="suggestions">${prompts.map((q) => '<button>' + q + '</button>').join('')}</div>
    <div id="thread"></div></div>
-   <form><input autocomplete="off" maxlength="400" required aria-label="Вопрос о школе" placeholder="Ваш вопрос о школе"><button aria-label="Отправить" class="btn dark">${icon('arrow')}</button></form>
+   <form><input autocomplete="off" maxlength="400" required aria-label="Вопрос о школе" placeholder="Например, как записаться?"><button aria-label="Отправить" class="btn dark">${icon('arrow')}</button></form>
    <small>Вопросы обрабатывает DeepSeek. Не указывайте личные данные.</small>`,
     'chat',
   )

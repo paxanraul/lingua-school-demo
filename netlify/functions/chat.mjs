@@ -15,10 +15,10 @@ export default async function handle(request) {
   const body = await request.json().catch(() => null)
   if (typeof body?.question !== 'string' || !body.question.trim() || body.question.length > 400)
     return reply({}, 400)
-  if (!key) return reply({}, 503)
   try {
     return reply(await consult(body.question.trim(), key))
   } catch (error) {
+    if (!key) return reply({}, 503)
     console.warn(/^Provider \d+$/.test(error.message) ? error.message : 'Chat unavailable')
     return reply({}, 502)
   }
